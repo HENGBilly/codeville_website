@@ -112,6 +112,10 @@ button:hover {
   text-align: center;
 }
 
+.indice:hover {
+    color:blue;
+}
+
 footer{
     padding: 20px;
     background-color: var(--color1);
